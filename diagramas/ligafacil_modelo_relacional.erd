@@ -1,0 +1,1362 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 421,
+    "database": 4,
+    "databaseName": "LIGAFACIL",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "t_rol",
+      "t_usuario",
+      "t_liga",
+      "t_categoria",
+      "t_fase",
+      "t_fecha",
+      "t_arbitro",
+      "t_sede",
+      "t_equipo",
+      "t_grupo",
+      "t_partido",
+      "t_jugador",
+      "t_tabla_posiciones",
+      "t_alineacion_partido",
+      "t_evento_partido"
+    ],
+    "relationshipIds": [
+      "r_rol_usuario",
+      "r_usuario_liga",
+      "r_usuario_equipo",
+      "r_liga_cat",
+      "r_cat_fase",
+      "r_cat_equipo",
+      "r_fase_fecha",
+      "r_fase_grupo",
+      "r_fecha_partido",
+      "r_sede_partido",
+      "r_arbitro_partido",
+      "r_equipo_partido_local",
+      "r_equipo_partido_visita",
+      "r_equipo_jugador",
+      "r_grupo_posiciones",
+      "r_equipo_posiciones",
+      "r_partido_alineacion",
+      "r_jugador_alineacion",
+      "r_partido_evento",
+      "r_jugador_evento",
+      "r_evento_auto"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "t_alineacion_partido": {
+        "id": "t_alineacion_partido",
+        "name": "ALINEACION_PARTIDO",
+        "columnIds": [
+          "c_ali_id",
+          "c_ali_par",
+          "c_ali_jug",
+          "c_ali_tit",
+          "c_ali_cam",
+          "c_ali_min"
+        ],
+        "ui": {
+          "x": 2164.6875,
+          "y": 231.25,
+          "color": "#9E9E9E"
+        }
+      },
+      "t_arbitro": {
+        "id": "t_arbitro",
+        "name": "ARBITRO",
+        "columnIds": [
+          "c_arb_id",
+          "c_arb_nom",
+          "c_arb_ape",
+          "c_arb_dni",
+          "c_arb_cat"
+        ],
+        "ui": {
+          "x": 1398.4375,
+          "y": 289.375,
+          "color": "#9E9E9E"
+        }
+      },
+      "t_categoria": {
+        "id": "t_categoria",
+        "name": "CATEGORIA",
+        "columnIds": [
+          "c_cat_id",
+          "c_cat_liga",
+          "c_cat_nombre",
+          "c_cat_mod"
+        ],
+        "ui": {
+          "x": 760,
+          "y": 60,
+          "color": "#2196F3"
+        }
+      },
+      "t_equipo": {
+        "id": "t_equipo",
+        "name": "EQUIPO",
+        "columnIds": [
+          "c_eq_id",
+          "c_eq_cat",
+          "c_eq_del",
+          "c_eq_nom",
+          "c_eq_logo"
+        ],
+        "ui": {
+          "x": 762.2395,
+          "y": 741.5922,
+          "color": "#FF9800"
+        }
+      },
+      "t_evento_partido": {
+        "id": "t_evento_partido",
+        "name": "EVENTO_PARTIDO",
+        "columnIds": [
+          "c_ev_id",
+          "c_ev_par",
+          "c_ev_jug",
+          "c_ev_rel",
+          "c_ev_min",
+          "c_ev_tipo",
+          "c_ev_sub",
+          "c_ev_desc",
+          "c_ev_multa",
+          "c_ev_pago"
+        ],
+        "ui": {
+          "x": 2086.5625,
+          "y": 456.5625,
+          "color": "#9C27B0"
+        }
+      },
+      "t_fase": {
+        "id": "t_fase",
+        "name": "FASE",
+        "columnIds": [
+          "c_fase_id",
+          "c_fase_cat",
+          "c_fase_nombre",
+          "c_fase_orden"
+        ],
+        "ui": {
+          "x": 1080,
+          "y": 60,
+          "color": "#2196F3"
+        }
+      },
+      "t_fecha": {
+        "id": "t_fecha",
+        "name": "FECHA",
+        "columnIds": [
+          "c_fecha_id",
+          "c_fecha_fase",
+          "c_fecha_num",
+          "c_fecha_prog"
+        ],
+        "ui": {
+          "x": 1400,
+          "y": 60,
+          "color": "#00BCD4"
+        }
+      },
+      "t_grupo": {
+        "id": "t_grupo",
+        "name": "GRUPO",
+        "columnIds": [
+          "c_grp_id",
+          "c_grp_fase",
+          "c_grp_nom"
+        ],
+        "ui": {
+          "x": 1085.2275,
+          "y": 238.4094,
+          "color": "#00BCD4"
+        }
+      },
+      "t_jugador": {
+        "id": "t_jugador",
+        "name": "JUGADOR",
+        "columnIds": [
+          "c_jug_id",
+          "c_jug_eq",
+          "c_jug_nom",
+          "c_jug_ape",
+          "c_jug_dni",
+          "c_jug_fnac",
+          "c_jug_cam",
+          "c_jug_pos"
+        ],
+        "ui": {
+          "x": 1737.8125,
+          "y": 579.0625,
+          "color": "#FF9800"
+        }
+      },
+      "t_liga": {
+        "id": "t_liga",
+        "name": "LIGA",
+        "columnIds": [
+          "c_liga_id",
+          "c_liga_org",
+          "c_liga_nombre",
+          "c_liga_temp",
+          "c_liga_estado"
+        ],
+        "ui": {
+          "x": 365.2036,
+          "y": 107.9453,
+          "color": "#2196F3"
+        }
+      },
+      "t_partido": {
+        "id": "t_partido",
+        "name": "PARTIDO",
+        "columnIds": [
+          "c_par_id",
+          "c_par_fecha",
+          "c_par_local",
+          "c_par_visita",
+          "c_par_sede",
+          "c_par_arb",
+          "c_par_fh",
+          "c_par_gl",
+          "c_par_gv",
+          "c_par_est"
+        ],
+        "ui": {
+          "x": 1820,
+          "y": 60,
+          "color": "#2196F3"
+        }
+      },
+      "t_rol": {
+        "id": "t_rol",
+        "name": "ROL",
+        "columnIds": [
+          "c_rol_id",
+          "c_rol_nom",
+          "c_rol_desc"
+        ],
+        "ui": {
+          "x": 566.508,
+          "y": 598.014,
+          "color": "#E91E63"
+        }
+      },
+      "t_sede": {
+        "id": "t_sede",
+        "name": "SEDE",
+        "columnIds": [
+          "c_sede_id",
+          "c_sede_nom",
+          "c_sede_dir",
+          "c_sede_dist",
+          "c_sede_sup"
+        ],
+        "ui": {
+          "x": 1398.125,
+          "y": 475,
+          "color": "#9C27B0"
+        }
+      },
+      "t_tabla_posiciones": {
+        "id": "t_tabla_posiciones",
+        "name": "TABLA_POSICIONES",
+        "columnIds": [
+          "c_pos_id",
+          "c_pos_grp",
+          "c_pos_eq",
+          "c_pos_pj",
+          "c_pos_pg",
+          "c_pos_pe",
+          "c_pos_pp",
+          "c_pos_gf",
+          "c_pos_gc",
+          "c_pos_dg",
+          "c_pos_pts"
+        ],
+        "ui": {
+          "x": 1049.0032,
+          "y": 427.494,
+          "color": "#4CAF50"
+        }
+      },
+      "t_usuario": {
+        "id": "t_usuario",
+        "name": "USUARIO",
+        "columnIds": [
+          "c_usu_id",
+          "c_usu_rol",
+          "c_usu_nom",
+          "c_usu_ape",
+          "c_usu_cor",
+          "c_usu_pass",
+          "c_usu_tel",
+          "c_usu_freg"
+        ],
+        "ui": {
+          "x": 665,
+          "y": 292.5,
+          "color": "#E91E63"
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "c_ali_cam": {
+        "id": "c_ali_cam",
+        "tableId": "t_alineacion_partido",
+        "name": "numero_camiseta",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ali_id": {
+        "id": "c_ali_id",
+        "tableId": "t_alineacion_partido",
+        "name": "id_alineacion",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_ali_jug": {
+        "id": "c_ali_jug",
+        "tableId": "t_alineacion_partido",
+        "name": "id_jugador",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ali_min": {
+        "id": "c_ali_min",
+        "tableId": "t_alineacion_partido",
+        "name": "minutos_jugados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0
+      },
+      "c_ali_par": {
+        "id": "c_ali_par",
+        "tableId": "t_alineacion_partido",
+        "name": "id_partido",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ali_tit": {
+        "id": "c_ali_tit",
+        "tableId": "t_alineacion_partido",
+        "name": "es_titular",
+        "dataType": "BIT",
+        "options": 8
+      },
+      "c_arb_ape": {
+        "id": "c_arb_ape",
+        "tableId": "t_arbitro",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_arb_cat": {
+        "id": "c_arb_cat",
+        "tableId": "t_arbitro",
+        "name": "categoria_arbitral",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "c_arb_dni": {
+        "id": "c_arb_dni",
+        "tableId": "t_arbitro",
+        "name": "dni",
+        "dataType": "VARCHAR(15)",
+        "options": 8
+      },
+      "c_arb_id": {
+        "id": "c_arb_id",
+        "tableId": "t_arbitro",
+        "name": "id_arbitro",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_arb_nom": {
+        "id": "c_arb_nom",
+        "tableId": "t_arbitro",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_cat_id": {
+        "id": "c_cat_id",
+        "tableId": "t_categoria",
+        "name": "id_categoria",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_cat_liga": {
+        "id": "c_cat_liga",
+        "tableId": "t_categoria",
+        "name": "id_liga",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_cat_mod": {
+        "id": "c_cat_mod",
+        "tableId": "t_categoria",
+        "name": "modalidad",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "c_cat_nombre": {
+        "id": "c_cat_nombre",
+        "tableId": "t_categoria",
+        "name": "nombre",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_eq_cat": {
+        "id": "c_eq_cat",
+        "tableId": "t_equipo",
+        "name": "id_categoria",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_eq_del": {
+        "id": "c_eq_del",
+        "tableId": "t_equipo",
+        "name": "id_usuario_delegado",
+        "dataType": "INT",
+        "options": 0
+      },
+      "c_eq_id": {
+        "id": "c_eq_id",
+        "tableId": "t_equipo",
+        "name": "id_equipo",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_eq_logo": {
+        "id": "c_eq_logo",
+        "tableId": "t_equipo",
+        "name": "logo_url",
+        "dataType": "VARCHAR(255)",
+        "options": 0
+      },
+      "c_eq_nom": {
+        "id": "c_eq_nom",
+        "tableId": "t_equipo",
+        "name": "nombre",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_ev_desc": {
+        "id": "c_ev_desc",
+        "tableId": "t_evento_partido",
+        "name": "descripcion",
+        "dataType": "VARCHAR(200)",
+        "options": 0
+      },
+      "c_ev_id": {
+        "id": "c_ev_id",
+        "tableId": "t_evento_partido",
+        "name": "id_evento",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_ev_jug": {
+        "id": "c_ev_jug",
+        "tableId": "t_evento_partido",
+        "name": "id_jugador",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ev_min": {
+        "id": "c_ev_min",
+        "tableId": "t_evento_partido",
+        "name": "minuto",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ev_multa": {
+        "id": "c_ev_multa",
+        "tableId": "t_evento_partido",
+        "name": "multa_monto",
+        "dataType": "DECIMAL(10,2)",
+        "default": "0",
+        "options": 0
+      },
+      "c_ev_pago": {
+        "id": "c_ev_pago",
+        "tableId": "t_evento_partido",
+        "name": "estado_pago",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
+      "c_ev_par": {
+        "id": "c_ev_par",
+        "tableId": "t_evento_partido",
+        "name": "id_partido",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_ev_rel": {
+        "id": "c_ev_rel",
+        "tableId": "t_evento_partido",
+        "name": "id_evento_relacionado",
+        "dataType": "INT",
+        "options": 0
+      },
+      "c_ev_sub": {
+        "id": "c_ev_sub",
+        "tableId": "t_evento_partido",
+        "name": "subtipo_evento",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "c_ev_tipo": {
+        "id": "c_ev_tipo",
+        "tableId": "t_evento_partido",
+        "name": "tipo_evento",
+        "dataType": "VARCHAR(30)",
+        "options": 8
+      },
+      "c_fase_cat": {
+        "id": "c_fase_cat",
+        "tableId": "t_fase",
+        "name": "id_categoria",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_fase_id": {
+        "id": "c_fase_id",
+        "tableId": "t_fase",
+        "name": "id_fase",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_fase_nombre": {
+        "id": "c_fase_nombre",
+        "tableId": "t_fase",
+        "name": "nombre",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_fase_orden": {
+        "id": "c_fase_orden",
+        "tableId": "t_fase",
+        "name": "orden",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_fecha_fase": {
+        "id": "c_fecha_fase",
+        "tableId": "t_fecha",
+        "name": "id_fase",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_fecha_id": {
+        "id": "c_fecha_id",
+        "tableId": "t_fecha",
+        "name": "id_fecha",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_fecha_num": {
+        "id": "c_fecha_num",
+        "tableId": "t_fecha",
+        "name": "numero_fecha",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_fecha_prog": {
+        "id": "c_fecha_prog",
+        "tableId": "t_fecha",
+        "name": "fecha_programada",
+        "dataType": "DATE",
+        "options": 0
+      },
+      "c_grp_fase": {
+        "id": "c_grp_fase",
+        "tableId": "t_grupo",
+        "name": "id_fase",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_grp_id": {
+        "id": "c_grp_id",
+        "tableId": "t_grupo",
+        "name": "id_grupo",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_grp_nom": {
+        "id": "c_grp_nom",
+        "tableId": "t_grupo",
+        "name": "nombre",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "c_jug_ape": {
+        "id": "c_jug_ape",
+        "tableId": "t_jugador",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_jug_cam": {
+        "id": "c_jug_cam",
+        "tableId": "t_jugador",
+        "name": "numero_camiseta",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_jug_dni": {
+        "id": "c_jug_dni",
+        "tableId": "t_jugador",
+        "name": "dni",
+        "dataType": "VARCHAR(15)",
+        "options": 8
+      },
+      "c_jug_eq": {
+        "id": "c_jug_eq",
+        "tableId": "t_jugador",
+        "name": "id_equipo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_jug_fnac": {
+        "id": "c_jug_fnac",
+        "tableId": "t_jugador",
+        "name": "fecha_nacimiento",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "c_jug_id": {
+        "id": "c_jug_id",
+        "tableId": "t_jugador",
+        "name": "id_jugador",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_jug_nom": {
+        "id": "c_jug_nom",
+        "tableId": "t_jugador",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_jug_pos": {
+        "id": "c_jug_pos",
+        "tableId": "t_jugador",
+        "name": "posicion",
+        "dataType": "VARCHAR(30)",
+        "options": 0
+      },
+      "c_liga_estado": {
+        "id": "c_liga_estado",
+        "tableId": "t_liga",
+        "name": "estado",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "c_liga_id": {
+        "id": "c_liga_id",
+        "tableId": "t_liga",
+        "name": "id_liga",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_liga_nombre": {
+        "id": "c_liga_nombre",
+        "tableId": "t_liga",
+        "name": "nombre",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_liga_org": {
+        "id": "c_liga_org",
+        "tableId": "t_liga",
+        "name": "id_usuario_organizador",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_liga_temp": {
+        "id": "c_liga_temp",
+        "tableId": "t_liga",
+        "name": "temporada",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "c_par_arb": {
+        "id": "c_par_arb",
+        "tableId": "t_partido",
+        "name": "id_arbitro",
+        "dataType": "INT",
+        "options": 0
+      },
+      "c_par_est": {
+        "id": "c_par_est",
+        "tableId": "t_partido",
+        "name": "estado",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "c_par_fecha": {
+        "id": "c_par_fecha",
+        "tableId": "t_partido",
+        "name": "id_fecha",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_par_fh": {
+        "id": "c_par_fh",
+        "tableId": "t_partido",
+        "name": "fecha_hora",
+        "dataType": "DATETIME",
+        "options": 8
+      },
+      "c_par_gl": {
+        "id": "c_par_gl",
+        "tableId": "t_partido",
+        "name": "goles_local",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0
+      },
+      "c_par_gv": {
+        "id": "c_par_gv",
+        "tableId": "t_partido",
+        "name": "goles_visitante",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0
+      },
+      "c_par_id": {
+        "id": "c_par_id",
+        "tableId": "t_partido",
+        "name": "id_partido",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_par_local": {
+        "id": "c_par_local",
+        "tableId": "t_partido",
+        "name": "id_equipo_local",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_par_sede": {
+        "id": "c_par_sede",
+        "tableId": "t_partido",
+        "name": "id_sede",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_par_visita": {
+        "id": "c_par_visita",
+        "tableId": "t_partido",
+        "name": "id_equipo_visitante",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_rol_desc": {
+        "id": "c_rol_desc",
+        "tableId": "t_rol",
+        "name": "descripcion",
+        "dataType": "VARCHAR(150)",
+        "options": 0
+      },
+      "c_rol_id": {
+        "id": "c_rol_id",
+        "tableId": "t_rol",
+        "name": "id_rol",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_rol_nom": {
+        "id": "c_rol_nom",
+        "tableId": "t_rol",
+        "name": "nombre",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "c_sede_dir": {
+        "id": "c_sede_dir",
+        "tableId": "t_sede",
+        "name": "direccion",
+        "dataType": "VARCHAR(200)",
+        "options": 8
+      },
+      "c_sede_dist": {
+        "id": "c_sede_dist",
+        "tableId": "t_sede",
+        "name": "distrito",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "c_sede_id": {
+        "id": "c_sede_id",
+        "tableId": "t_sede",
+        "name": "id_sede",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_sede_nom": {
+        "id": "c_sede_nom",
+        "tableId": "t_sede",
+        "name": "nombre",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_sede_sup": {
+        "id": "c_sede_sup",
+        "tableId": "t_sede",
+        "name": "tipo_superficie",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "c_pos_dg": {
+        "id": "c_pos_dg",
+        "tableId": "t_tabla_posiciones",
+        "name": "diferencia_goles",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_eq": {
+        "id": "c_pos_eq",
+        "tableId": "t_tabla_posiciones",
+        "name": "id_equipo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_pos_gc": {
+        "id": "c_pos_gc",
+        "tableId": "t_tabla_posiciones",
+        "name": "goles_contra",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_gf": {
+        "id": "c_pos_gf",
+        "tableId": "t_tabla_posiciones",
+        "name": "goles_favor",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_grp": {
+        "id": "c_pos_grp",
+        "tableId": "t_tabla_posiciones",
+        "name": "id_grupo",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_pos_id": {
+        "id": "c_pos_id",
+        "tableId": "t_tabla_posiciones",
+        "name": "id_posicion",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_pos_pe": {
+        "id": "c_pos_pe",
+        "tableId": "t_tabla_posiciones",
+        "name": "partidos_empatados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_pg": {
+        "id": "c_pos_pg",
+        "tableId": "t_tabla_posiciones",
+        "name": "partidos_ganados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_pj": {
+        "id": "c_pos_pj",
+        "tableId": "t_tabla_posiciones",
+        "name": "partidos_jugados",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_pp": {
+        "id": "c_pos_pp",
+        "tableId": "t_tabla_posiciones",
+        "name": "partidos_perdidos",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_pos_pts": {
+        "id": "c_pos_pts",
+        "tableId": "t_tabla_posiciones",
+        "name": "puntos",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8
+      },
+      "c_usu_ape": {
+        "id": "c_usu_ape",
+        "tableId": "t_usuario",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_usu_cor": {
+        "id": "c_usu_cor",
+        "tableId": "t_usuario",
+        "name": "correo",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_usu_freg": {
+        "id": "c_usu_freg",
+        "tableId": "t_usuario",
+        "name": "fecha_registro",
+        "dataType": "DATETIME",
+        "options": 8
+      },
+      "c_usu_id": {
+        "id": "c_usu_id",
+        "tableId": "t_usuario",
+        "name": "id_usuario",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_usu_nom": {
+        "id": "c_usu_nom",
+        "tableId": "t_usuario",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "c_usu_pass": {
+        "id": "c_usu_pass",
+        "tableId": "t_usuario",
+        "name": "contrasena_hash",
+        "dataType": "VARCHAR(255)",
+        "options": 8
+      },
+      "c_usu_rol": {
+        "id": "c_usu_rol",
+        "tableId": "t_usuario",
+        "name": "id_rol",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_usu_tel": {
+        "id": "c_usu_tel",
+        "tableId": "t_usuario",
+        "name": "telefono",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      }
+    },
+    "relationshipEntities": {
+      "r_arbitro_partido": {
+        "id": "r_arbitro_partido",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_arbitro",
+          "columnIds": [
+            "c_arb_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_arb"
+          ]
+        }
+      },
+      "r_cat_equipo": {
+        "id": "r_cat_equipo",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_categoria",
+          "columnIds": [
+            "c_cat_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_cat"
+          ]
+        }
+      },
+      "r_cat_fase": {
+        "id": "r_cat_fase",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_categoria",
+          "columnIds": [
+            "c_cat_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_fase",
+          "columnIds": [
+            "c_fase_cat"
+          ]
+        }
+      },
+      "r_equipo_jugador": {
+        "id": "r_equipo_jugador",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_jugador",
+          "columnIds": [
+            "c_jug_eq"
+          ]
+        }
+      },
+      "r_equipo_partido_local": {
+        "id": "r_equipo_partido_local",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_local"
+          ]
+        }
+      },
+      "r_equipo_partido_visita": {
+        "id": "r_equipo_partido_visita",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_visita"
+          ]
+        }
+      },
+      "r_equipo_posiciones": {
+        "id": "r_equipo_posiciones",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_tabla_posiciones",
+          "columnIds": [
+            "c_pos_eq"
+          ]
+        }
+      },
+      "r_evento_auto": {
+        "id": "r_evento_auto",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_evento_partido",
+          "columnIds": [
+            "c_ev_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_evento_partido",
+          "columnIds": [
+            "c_ev_rel"
+          ]
+        }
+      },
+      "r_fase_fecha": {
+        "id": "r_fase_fecha",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_fase",
+          "columnIds": [
+            "c_fase_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_fecha",
+          "columnIds": [
+            "c_fecha_fase"
+          ]
+        }
+      },
+      "r_fase_grupo": {
+        "id": "r_fase_grupo",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_fase",
+          "columnIds": [
+            "c_fase_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_grupo",
+          "columnIds": [
+            "c_grp_fase"
+          ]
+        }
+      },
+      "r_fecha_partido": {
+        "id": "r_fecha_partido",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_fecha",
+          "columnIds": [
+            "c_fecha_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_fecha"
+          ]
+        }
+      },
+      "r_grupo_posiciones": {
+        "id": "r_grupo_posiciones",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_grupo",
+          "columnIds": [
+            "c_grp_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_tabla_posiciones",
+          "columnIds": [
+            "c_pos_grp"
+          ]
+        }
+      },
+      "r_jugador_alineacion": {
+        "id": "r_jugador_alineacion",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_jugador",
+          "columnIds": [
+            "c_jug_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_alineacion_partido",
+          "columnIds": [
+            "c_ali_jug"
+          ]
+        }
+      },
+      "r_jugador_evento": {
+        "id": "r_jugador_evento",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_jugador",
+          "columnIds": [
+            "c_jug_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_evento_partido",
+          "columnIds": [
+            "c_ev_jug"
+          ]
+        }
+      },
+      "r_liga_cat": {
+        "id": "r_liga_cat",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_liga",
+          "columnIds": [
+            "c_liga_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_categoria",
+          "columnIds": [
+            "c_cat_liga"
+          ]
+        }
+      },
+      "r_partido_alineacion": {
+        "id": "r_partido_alineacion",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_alineacion_partido",
+          "columnIds": [
+            "c_ali_par"
+          ]
+        }
+      },
+      "r_partido_evento": {
+        "id": "r_partido_evento",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_evento_partido",
+          "columnIds": [
+            "c_ev_par"
+          ]
+        }
+      },
+      "r_rol_usuario": {
+        "id": "r_rol_usuario",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_rol",
+          "columnIds": [
+            "c_rol_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_usuario",
+          "columnIds": [
+            "c_usu_rol"
+          ]
+        }
+      },
+      "r_sede_partido": {
+        "id": "r_sede_partido",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_sede",
+          "columnIds": [
+            "c_sede_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_partido",
+          "columnIds": [
+            "c_par_sede"
+          ]
+        }
+      },
+      "r_usuario_equipo": {
+        "id": "r_usuario_equipo",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_usuario",
+          "columnIds": [
+            "c_usu_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_equipo",
+          "columnIds": [
+            "c_eq_del"
+          ]
+        }
+      },
+      "r_usuario_liga": {
+        "id": "r_usuario_liga",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "t_usuario",
+          "columnIds": [
+            "c_usu_id"
+          ]
+        },
+        "end": {
+          "tableId": "t_liga",
+          "columnIds": [
+            "c_liga_org"
+          ]
+        }
+      }
+    }
+  }
+}
